@@ -19,11 +19,11 @@ The project was developed as a practical exercise in mechanical design, 3D model
 
 **Pistons and Crankshaft**
 
-![Pistons and Crankshaft](Media/Screenshots/pistons-and-crankshaft.png)
+![Pistons and Crankshaft](Media/Screenshots/Pistons-and-crankshaft.png)
 
 **Camshaft Mechanism**
 
-![Camshaft Mechanism](Media/Screenshots/camshaft-mechanism.png)
+![Camshaft Mechanism](Media/Screenshots/Camshaft-mechanism.png)
 
 ## Animation
 
