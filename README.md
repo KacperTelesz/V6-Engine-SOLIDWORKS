@@ -13,7 +13,7 @@ The project was developed as a practical exercise in mechanical design, 3D model
 
 ### Complete V6 Engine Assembly
 
-![V6 Engine Isometric View](Media/Screenshots/engine-isometric-view.png)
+![V6 Engine Isometric View](Media/Screenshots/Engine Isometric View.png)
 
 ### Main Mechanisms
 
