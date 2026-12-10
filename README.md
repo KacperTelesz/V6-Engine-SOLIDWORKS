@@ -35,7 +35,7 @@ The animation presents:
 - Camshaft mechanism operation.
 - Timing gear rotation.
 
-[Watch the V6 Engine Animation](Media/Animation/engine-animation.mp4)
+[Watch the V6 Engine Animation](Media/Animation/Engine-Animation.mp4)
 
 ## CAD Components
 
